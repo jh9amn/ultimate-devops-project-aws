@@ -91,6 +91,11 @@ kubectl get pods -n kube-system
 kubectl logs aws-load-balance-controller-bcdf9c758-6cs7j -n kube-system
 ```
 
+Change service type to NodePort Mode:
+```
+kubectl edit svc opentelemetry-demo-frontendproxy
+```
+
 Verify that the deployments are running.
 
 ```
