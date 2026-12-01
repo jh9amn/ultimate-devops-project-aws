@@ -84,11 +84,14 @@ helm install aws-load-balancer-controller eks/aws-load-balancer-controller \
   --set vpcId=<your-vpc-id>
 ```
 
-Verify that the deployments are running.
-
 ```
 kubectl get pods -n kube-system
+
+# Verify their should no error
+kubectl logs aws-load-balance-controller-bcdf9c758-6cs7j -n kube-system
 ```
+
+Verify that the deployments are running.
 
 ```
 kubectl get deployment -n kube-system aws-load-balancer-controller
